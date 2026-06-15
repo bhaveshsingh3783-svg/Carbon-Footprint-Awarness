@@ -1,0 +1,8 @@
+{
+  "name": "Carbon Footprint Awareness Platform",
+  "description": "An engaging, comprehensive platform to understand, track, and reduce your carbon footprint using dynamic calculators, historical activity logging, and AI-powered personalized suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
